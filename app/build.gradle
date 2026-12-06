@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.geminiclean.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.geminiclean.app'
+        minSdk 30          // Android 11 trở lên (cần MediaStore.createWriteRequest)
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        // Khóa ký cố định (đi kèm dự án) để các bản build sau cài đè được lên bản trước
+        app {
+            storeFile file('signing.keystore')
+            storePassword 'geminiclean'
+            keyAlias 'geminiclean'
+            keyPassword 'geminiclean'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.app
+        }
+        debug {
+            signingConfig signingConfigs.app
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}

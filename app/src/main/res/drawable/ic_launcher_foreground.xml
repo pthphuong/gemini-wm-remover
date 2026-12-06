@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ngôi sao 4 cánh -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,30 C56,45 63,52 78,54 C63,56 56,63 54,78 C52,63 45,56 30,54 C45,52 52,45 54,30 Z" />
+    <!-- Vạch gạch chéo -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M36,72 L72,36" />
+    <path
+        android:strokeColor="#FF4A5BF0"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M36,72 L72,36" />
+</vector>
